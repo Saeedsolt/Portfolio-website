@@ -3,7 +3,7 @@ const navBtn = document.querySelectorAll(".nav-btn");
 const HomeBtn = document.querySelector(".Home-btn");
 const projectBtn = document.querySelector(".project-btn");
 const contcatBtn = document.querySelector(".contact-btn");
-
+const mood = document.querySelector(".mood")
 
 
 
@@ -24,19 +24,26 @@ HomeBtn.addEventListener("click", ()=>{
 
     setTimeout(()=>{
         window.location.href = "index.html";
-    }, 400)
+    }, 500)
 });
 projectBtn.addEventListener("click", ()=>{
     document.body.classList.add("fade-out");
     
         setTimeout(()=>{
         window.location.href = "project.html";
-    }, 400)
+    }, 500)
 });
 contcatBtn.addEventListener("click", ()=>{
     document.body.classList.add("fade-out");
 
     setTimeout(()=>{
         window.location.href = "contact.html";
-    }, 400)
+    }, 500)
+});
+
+
+// dark and light mood
+mood.addEventListener("click", ()=>{
+    document.body.classList.toggle("light-mood");
+    
 })

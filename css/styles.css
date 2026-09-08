@@ -23,6 +23,11 @@
     --border: #1e293b;
     --border-active: #3b82f6;
 }
+
+.light-mood{
+    background-color: #ededed;
+    color: #070b17;
+}
 @font-face {
     font-family: "popins";
     src: url(../assets/font/Poppins_www.Downloadha.com/Poppins/PoppinsLatin-Regular.otf);
@@ -102,6 +107,7 @@ body.fade-out{
     padding: .5rem 0.3rem;
     display: flex;
     justify-content: space-between;
+    align-items: center;
 }
 .header-top .header-top-left{
     display: flex;
@@ -117,5 +123,38 @@ body.fade-out{
 }
 .header-top .header-top-right .mood{
     display: flex;
+    border-radius: 50%;
+    width: 2.5rem;
+    height: 2.5rem;
     align-items: center;
+    justify-content: center;
+    background-color: #162033;
+    padding-top: .31rem;
+    
+}
+/* header bottom */
+.header-bottom{
+    margin-top: 3rem;
+    padding: 1rem;
+}
+.header-bottom .section-top{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+.header-bottom .section-top .hello-text{
+    background-color: #162033;
+    width: 6rem;
+    padding: .3rem .9rem;
+    border-radius: 1rem;
+}
+.header-bottom .section-top .title-header{
+    margin-left: .5rem;
+    font-size: 2.2rem;
+}
+.header-bottom .section-top .text-job{
+    background: linear-gradient(135deg, rgba(124, 58, 237, 0.9), rgba(37,99,235,0.9));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
 }
