@@ -4,9 +4,28 @@ const HomeBtn = document.querySelector(".Home-btn");
 const projectBtn = document.querySelector(".project-btn");
 const contcatBtn = document.querySelector(".contact-btn");
 const mood = document.querySelector(".mood")
+const container = document.getElementById("rain");
+const titleHeader = document.querySelector(".title-header")
+
+const colors = [
+    "#7c5cff",
+    "#00c8ff",
+    "#a855f7",
+    "#ffffff"
+];
+
+const textName = "Saeed Soltani";
+let index = 0
 
 
-
+function typeText (){
+    if(index < textName.length){
+        titleHeader.textContent += textName[index];
+        index++;
+        setTimeout(typeText, 200)
+    }
+}
+window.addEventListener("load", typeText)
 
 
 
@@ -47,3 +66,32 @@ mood.addEventListener("click", ()=>{
     document.body.classList.toggle("light-mood");
     
 })
+
+
+for (let i = 0; i < 50; i++) {
+
+    const particle = document.createElement("span");
+
+    particle.classList.add("particle");
+
+    const size = Math.random() * 4 + 2;
+
+    particle.style.width = `${size}px`;
+    particle.style.height = `${size}px`;
+
+    particle.style.left = `${Math.random() * 100}%`;
+
+    particle.style.background =
+        colors[Math.floor(Math.random() * colors.length)];
+
+    particle.style.boxShadow =
+        `0 0 10px ${particle.style.background}`;
+
+    particle.style.animationDuration =
+        `${Math.random() * 8 + 5}s`;
+
+    particle.style.animationDelay =
+        `${Math.random() * 10}s`;
+
+    container.appendChild(particle);
+}
