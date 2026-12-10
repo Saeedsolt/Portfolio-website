@@ -45,6 +45,7 @@ body{
     height: 100dvh;
     transition: opacity 0.4s ease;
     animation: pagein 0.4s ease;
+    
 }
 @keyframes pagein{
     from{
@@ -60,14 +61,15 @@ body.fade-out{
     opacity: 0;
 }
 
-.container{
-    width: 1140px;
+.contaner{
+    width: 98%;
     margin: 0 auto;
     height: 100%;
     
 }
 .contaner-nav{
     position: relative;
+    display: none;
 }
 .nav{
     width: 92%;
@@ -218,6 +220,9 @@ body.fade-out{
     border: none;
     padding: .7rem .9rem;
     border-radius: .5rem;
+    display: flex;
+    align-items: center;
+    gap: .4rem;
 }
 .btns .btn-contact{
     color: white;
@@ -226,6 +231,9 @@ body.fade-out{
     padding: .7rem .9rem;
     border-radius: .5rem;
     background: var(--bg-secondary);
+    display: flex;
+    align-items: center;
+    gap: .4rem;
 }
 
 .contact{
@@ -330,4 +338,62 @@ body.fade-out{
 
 .about-me .table div .column-tow{
     margin-left: .8rem;
+}
+
+/* skills */
+.skills{
+    padding: 1.1rem;
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+.skills .skill{
+    background: var(--bg-card);
+    width: 10.4rem;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: .5rem;
+    border: 2px solid var(--border);
+}
+.skills .skill span svg{
+    width: 7rem;
+}
+.skill-bar {
+    width: 95%;
+    height: 10px;
+    background: var(--border);
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.skill-progress {
+    width: 99%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        #2563eb,
+        #9333ea
+    );
+    border-radius: 20px;
+}
+.skill-js{
+    width: 85%;
+}
+.skill-ts{
+    width: 60%;
+}
+.skill-react{
+    width: 50%;
+}
+.skill-tl{
+    width: 80%;
+}
+
+.skill-renga{
+    width: 100%;
+    display: flex;
+    gap: .5rem;
+    align-items: center;
 }
