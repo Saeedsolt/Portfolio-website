@@ -3,95 +3,90 @@ const navBtn = document.querySelectorAll(".nav-btn");
 const HomeBtn = document.querySelector(".Home-btn");
 const projectBtn = document.querySelector(".project-btn");
 const contcatBtn = document.querySelector(".contact-btn");
-const mood = document.querySelector(".mood")
+const mood = document.querySelector(".mood");
 const container = document.getElementById("rain");
-const titleHeader = document.querySelector(".title-header")
+const titleHeader = document.querySelector(".title-header");
+const spinner = document.querySelector(".spinner");
 
-const colors = [
-    "#7c5cff",
-    "#00c8ff",
-    "#a855f7",
-    "#ffffff"
-];
+const colors = ["#7c5cff", "#00c8ff", "#a855f7", "#ffffff"];
 
 const textName = "Saeed Soltani";
-let index = 0
+let index = 0;
 
-
-function typeText (){
-    if(index < textName.length){
-        titleHeader.textContent += textName[index];
-        index++;
-        setTimeout(typeText, 200)
-    }
+function typeText() {
+  if (index < textName.length) {
+    titleHeader.textContent += textName[index];
+    index++;
+    setTimeout(typeText, 200);
+  }
 }
-window.addEventListener("load", typeText)
+window.addEventListener("load", typeText);
 
-
-
-
-navBtn.forEach((item)=>{
-   item.addEventListener("click", ()=>{
-    navBtn.forEach((item)=>item.classList.remove("active"))
+navBtn.forEach((item) => {
+  item.addEventListener("click", () => {
+    navBtn.forEach((item) => item.classList.remove("active"));
     item.classList.add("active");
-
-   }) 
-})
-
-HomeBtn.addEventListener("click", ()=>{
-    document.body.classList.add("fade-out");
-
-    setTimeout(()=>{
-        window.location.href = "index.html";
-    }, 500)
-});
-projectBtn.addEventListener("click", ()=>{
-    document.body.classList.add("fade-out");
-    
-        setTimeout(()=>{
-        window.location.href = "project.html";
-    }, 500)
-});
-contcatBtn.addEventListener("click", ()=>{
-    document.body.classList.add("fade-out");
-
-    setTimeout(()=>{
-        window.location.href = "contact.html";
-    }, 500)
+  });
 });
 
+HomeBtn.addEventListener("click", () => {
+  document.body.classList.add("fade-out");
+
+  setTimeout(() => {
+    window.location.href = "index.html";
+  }, 500);
+});
+projectBtn.addEventListener("click", () => {
+  document.body.classList.add("fade-out");
+
+  setTimeout(() => {
+    window.location.href = "project.html";
+  }, 500);
+});
+contcatBtn.addEventListener("click", () => {
+  document.body.classList.add("fade-out");
+
+  setTimeout(() => {
+    window.location.href = "contact.html";
+  }, 500);
+});
 
 // dark and light mood
-mood.addEventListener("click", ()=>{
-    document.body.classList.toggle("light-mood");
-    
-})
-
+mood.addEventListener("click", () => {
+  document.body.classList.toggle("light-mood");
+});
 
 for (let i = 0; i < 50; i++) {
+  const particle = document.createElement("span");
 
-    const particle = document.createElement("span");
+  particle.classList.add("particle");
 
-    particle.classList.add("particle");
+  const size = Math.random() * 4 + 2;
 
-    const size = Math.random() * 4 + 2;
+  particle.style.width = `${size}px`;
+  particle.style.height = `${size}px`;
 
-    particle.style.width = `${size}px`;
-    particle.style.height = `${size}px`;
+  particle.style.left = `${Math.random() * 100}%`;
 
-    particle.style.left = `${Math.random() * 100}%`;
+  particle.style.background = colors[Math.floor(Math.random() * colors.length)];
 
-    particle.style.background =
-        colors[Math.floor(Math.random() * colors.length)];
+  particle.style.boxShadow = `0 0 10px ${particle.style.background}`;
 
-    particle.style.boxShadow =
-        `0 0 10px ${particle.style.background}`;
+  particle.style.animationDuration = `${Math.random() * 8 + 5}s`;
 
-    particle.style.animationDuration =
-        `${Math.random() * 8 + 5}s`;
+  particle.style.animationDelay = `${Math.random() * 10}s`;
 
-    particle.style.animationDelay =
-        `${Math.random() * 10}s`;
-
-    container.appendChild(particle);
+  container.appendChild(particle);
 }
+
+// load
+window.addEventListener("load", () => {
+  const preloader = document.querySelector(".preloader");
+
+  setTimeout(() => {
+    preloader.classList.add("hide");
+
+    document.body.classList.remove("loading");
+    document.body.classList.add("loaded");
+  }, 1000);
+});
