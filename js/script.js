@@ -8,7 +8,8 @@ const container = document.getElementById("rain");
 const titleHeader = document.querySelector(".title-header");
 const spinner = document.querySelector(".spinner");
 
-const colors = ["#7c5cff", "#00c8ff", "#a855f7", "#ffffff"];
+const colors = ["#ff7a30", "#ffb25c", "#d9531a", "#ff8a4c"];
+
 
 const textName = "Saeed Soltani";
 let index = 0;
