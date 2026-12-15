@@ -32,15 +32,15 @@
           <section class="header-top-nav">
             <nav>
                 <ul>
-                    <li><a href="#">Home</a></li>
-                    <li><a href="#">About</a></li>
-                    <li><a href="#">Project</a></li>
-                    <li><a href="#">Contact</a></li>
+                    <li><a href="#" class="link-menu active-link" data-link="home-link">Home</a></li>
+                    <li><a href="#" class="link-menu " data-link="about-link">About</a></li>
+                    <li><a href="#" class="link-menu " data-link="project-link">Project</a></li>
+                    <li><a href="#" class="link-menu " data-link="contact-link">Contact</a></li>
                 </ul>
             </nav>
           </section>
           <section class="header-top-right">
-            <div class="mood">
+            <button class="mood">
               <span
                 ><svg
                   xmlns="http://www.w3.org/2000/svg"
@@ -64,7 +64,7 @@
                   <path d="m6.34 17.66-1.41 1.41" />
                   <path d="m19.07 4.93-1.41 1.41" /></svg
               ></span>
-            </div>
+            </button>
           </section>
         </section>
 
@@ -192,7 +192,7 @@
 
           <section class="section-buttom">
             <img
-              src="./assets/image/photo-me.jpg"
+              src="./assets/image/photo-head.jpg"
               alt="me"
               class="profile-image"
             />
@@ -202,7 +202,7 @@
 
       <!-- about me -->
        <main>
-      <section class="about-me">
+      <section class="about-me" id="about">
         <section class="text-about">
           <h2>About Me</h2>
           <p>
@@ -742,7 +742,7 @@
             ></span>
             Home
           </button>
-          <button class="nav-btn back">
+          <button class="nav-btn back about-btn">
             <svg
               xmlns="http://www.w3.org/2000/svg"
               width="20"

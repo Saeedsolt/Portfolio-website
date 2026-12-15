@@ -1,12 +1,16 @@
 // el
 const navBtn = document.querySelectorAll(".nav-btn");
 const HomeBtn = document.querySelector(".Home-btn");
+const aboutBtn = document.querySelector(".about-btn")
 const projectBtn = document.querySelector(".project-btn");
 const contcatBtn = document.querySelector(".contact-btn");
 const mood = document.querySelector(".mood");
 const container = document.getElementById("rain");
 const titleHeader = document.querySelector(".title-header");
 const spinner = document.querySelector(".spinner");
+const linkMenu = document.querySelectorAll(".link-menu");
+const sectionAbout = document.querySelector("#about")
+
 
 const colors = ["#ff7a30", "#ffb25c", "#d9531a", "#ff8a4c"];
 
@@ -37,6 +41,13 @@ HomeBtn.addEventListener("click", () => {
     window.location.href = "index.html";
   }, 500);
 });
+aboutBtn.addEventListener("click", ()=>{
+  window.location.href = "#about";
+    sectionAbout.scrollIntoView({
+      behavior: "smooth",
+      block: "start"
+    });
+})
 projectBtn.addEventListener("click", () => {
   document.body.classList.add("fade-out");
 
@@ -57,7 +68,7 @@ mood.addEventListener("click", () => {
   document.body.classList.toggle("light-mood");
 });
 
-for (let i = 0; i < 50; i++) {
+for (let i = 0; i < 30; i++) {
   const particle = document.createElement("span");
 
   particle.classList.add("particle");
@@ -89,5 +100,29 @@ window.addEventListener("load", () => {
 
     document.body.classList.remove("loading");
     document.body.classList.add("loaded");
-  }, 1000);
+  }, 600);
 });
+
+
+// menu header
+linkMenu.forEach((item)=>{
+  item.addEventListener("click",(e)=>{
+    e.preventDefault();
+    const dataLink = item.dataset.link
+    if(dataLink === 'home-link'){
+      window.location = "index.html"
+    }else if(dataLink === 'about-link'){
+      window.location = "#about"
+    }else if(dataLink === 'project-link'){
+      window.location = "project.html"
+    }else if(dataLink === 'contact-link'){
+      window.location = "contact.html"
+    }
+
+    linkMenu.forEach((item)=>{
+      item.classList.remove("active-link")
+    });
+    item.classList.add("active-link");
+    
+  })
+})

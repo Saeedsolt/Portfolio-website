@@ -121,6 +121,7 @@ body {
   transition: opacity 0.4s ease;
   animation: pagein 0.4s ease;
   overflow: auto;
+  scroll-behavior: smooth;
 }
 @keyframes pagein {
   from {
@@ -276,6 +277,7 @@ body.loading {
   justify-content: center;
   background-color: var(--bg-card-hover);
   padding-top: 0.31rem;
+  border: none;
 }
 /* header bottom */
 .header-bottom {
@@ -387,6 +389,9 @@ body.loading {
 }
 .contact img {
   width: 28px;
+}
+.active-link{
+  color: var(--blue) !important;
 }
 
 #typing::after {
