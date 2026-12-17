@@ -25,7 +25,9 @@ function typeText() {
     setTimeout(typeText, 200);
   }
 }
-window.addEventListener("load", typeText);
+if(titleHeader){
+  window.addEventListener("load", typeText);
+}
 
 navBtn.forEach((item) => {
   item.addEventListener("click", () => {
@@ -39,28 +41,30 @@ HomeBtn.addEventListener("click", () => {
 
   setTimeout(() => {
     window.location.href = "index.html";
-  }, 500);
+  }, 300);
 });
-aboutBtn.addEventListener("click", ()=>{
+if(sectionAbout){
+  aboutBtn.addEventListener("click", ()=>{
   window.location.href = "#about";
     sectionAbout.scrollIntoView({
       behavior: "smooth",
       block: "start"
     });
-})
+});
+}
 projectBtn.addEventListener("click", () => {
   document.body.classList.add("fade-out");
 
   setTimeout(() => {
     window.location.href = "project.html";
-  }, 500);
+  }, 300);
 });
 contcatBtn.addEventListener("click", () => {
   document.body.classList.add("fade-out");
 
   setTimeout(() => {
     window.location.href = "contact.html";
-  }, 500);
+  }, 300);
 });
 
 // dark and light mood
@@ -68,7 +72,7 @@ mood.addEventListener("click", () => {
   document.body.classList.toggle("light-mood");
 });
 
-for (let i = 0; i < 30; i++) {
+for (let i = 0; i < 20; i++) {
   const particle = document.createElement("span");
 
   particle.classList.add("particle");
@@ -87,8 +91,10 @@ for (let i = 0; i < 30; i++) {
   particle.style.animationDuration = `${Math.random() * 8 + 5}s`;
 
   particle.style.animationDelay = `${Math.random() * 10}s`;
+  if(container){
+    container.appendChild(particle);
 
-  container.appendChild(particle);
+  }
 }
 
 // load
@@ -100,7 +106,7 @@ window.addEventListener("load", () => {
 
     document.body.classList.remove("loading");
     document.body.classList.add("loaded");
-  }, 600);
+  }, 300);
 });
 
 
@@ -126,3 +132,18 @@ linkMenu.forEach((item)=>{
     
   })
 })
+
+// lezy loding
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add("show");
+
+            observer.unobserve(entry.target);
+        }
+    });
+});
+
+document.querySelectorAll(".lazy-item").forEach(item => {
+    observer.observe(item);
+});

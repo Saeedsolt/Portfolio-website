@@ -4,15 +4,119 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Developer | سعید سلطانی</title>
+    <meta
+      name="description"
+      content="Saeed Soltani, a front-end developer from Tehran. I build modern, responsive websites with HTML, CSS, JavaScript and React."
+    />
     <link rel="shortcut icon" href="./assets/image/1000127958-removebg-preview.png" type="image/x-icon">
     <link rel="stylesheet" href="css/styles.css">
 </head>
-<body>
+<body class="loading">
+    <div class="preloader">
+      <div class="spinner">
+        <div class="spinner1"></div>
+      </div>
+    </div>
     <div class="contaner">
         <header>
-            <section class="header-top"><h1>project</h1></section>
-            <section class="header-bottom"></section>
+        <div class="rain-container" id="rain"></div>
+
+            <section class="header-top">
+          <section class="header-top-left">
+            <img src="./assets/image/logo.png" alt="logo" class="logo" />
+            <h3 class="logo-title">dev</h3>
+          </section>
+          <section class="header-top-nav">
+            <nav>
+                <ul>
+                    <li><a href="#" class="link-menu active-link" data-link="home-link">Home</a></li>
+                    <li><a href="#" class="link-menu " data-link="about-link">About</a></li>
+                    <li><a href="#" class="link-menu " data-link="project-link">Project</a></li>
+                    <li><a href="#" class="link-menu " data-link="contact-link">Contact</a></li>
+                </ul>
+            </nav>
+          </section>
+          <section class="header-top-right">
+            <button class="mood">
+              <span
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#ededed"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-sun-icon lucide-sun"
+                >
+                  <circle cx="12" cy="12" r="4" />
+                  <path d="M12 2v2" />
+                  <path d="M12 20v2" />
+                  <path d="m4.93 4.93 1.41 1.41" />
+                  <path d="m17.66 17.66 1.41 1.41" />
+                  <path d="M2 12h2" />
+                  <path d="M20 12h2" />
+                  <path d="m6.34 17.66-1.41 1.41" />
+                  <path d="m19.07 4.93-1.41 1.41" /></svg
+              ></span>
+            </button>
+          </section>
+        </section>
         </header>
+
+        <!-- main --------------------------------->
+         <main class="my-project">
+            <section class="titile-my-project lazy-item">
+                <h2>My Project</h2>
+                <p>Here are some of the project lve worked on. <br>
+                Each project is built passion and attention to detali.</p>
+            </section>
+            <section class="projects">
+                <section class="card-project">
+                    <div>
+                        <img src="./assets/image/project-game.webp" alt="project-game">
+                    </div>
+                    <div class="description">
+                        <h2>chess game</h2>
+                        <span>A chess game built with HTML, CSS, and JavaScript. It features a two-player mode, interactive chessboard, and legal move validation. This project demonstrates my JavaScript skills and problem-solving abilities.</span>
+                        <div class="tools">
+                            <div>
+                                <span>Html</span>
+                                <span>Css</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <a href="https://saeedsolt.github.io/chess-game" target="_blank" rel="noopener noreferrer">Demo <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1572b6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link preview-icon"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+                        </div>
+                    </div>
+                </section>
+            
+                <section class="card-project">
+                    <div>
+                        <img src="./assets/image/project-menu.webp" alt="project-game">
+                    </div>
+                    <div class="description">
+                        <h2>restorunt menu</h2>
+                        <span>A responsive restaurant menu website built with HTML, CSS, and JavaScript. It features interactive food cards, dynamic product details, and a user-friendly interface.</span>
+                        <div class="tools">
+                            <div>
+                                <span>Html</span>
+                                <span>Css</span>
+                                <span>JavaScript</span>
+                            </div>
+                            <a href="https://foodino-menu.netlify.app">Demo <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1572b6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-external-link preview-icon"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg></a>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="section-message">
+                    <h3>More Project Coming soon</h3>
+                    <span>New ideas are in progress. Stay tuned for more exciting projects!</span>
+                    <span>COMING SOON</span>
+                </section>
+            </section>
+         </main>
 
         <!-- nav -->
          <div class="contaner-nav">
