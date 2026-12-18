@@ -4,15 +4,154 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Developer | سعید سلطانی</title>
-    <link rel="shortcut icon" href="./assets/image/1000127958-removebg-preview.png" type="image/x-icon">
+    <link rel="shortcut icon" href="./assets/image/logo.webp" type="image/x-icon">
     <link rel="stylesheet" href="css/styles.css">
 </head>
-<body>
+<body class="loading">
+    <div class="preloader">
+      <div class="spinner">
+        <div class="spinner1"></div>
+      </div>
+    </div>
     <div class="contaner">
         <header>
-            <section class="header-top"></section>
-            <section class="header-bottom"></section>
-        </header>
+        <div class="rain-container" id="rain"></div>
+
+        <section class="header-top">
+          <section class="header-top-left">
+            <img src="./assets/image/logo.webp" alt="logo" class="logo" />
+            <h3 class="logo-title">dev</h3>
+          </section>
+          <section class="header-top-nav">
+            <nav>
+              <ul>
+                <li>
+                  <a
+                    href="#"
+                    class="link-menu active-link"
+                    data-link="home-link"
+                    >Home</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="link-menu" data-link="about-link">About</a>
+                </li>
+                <li>
+                  <a href="#" class="link-menu" data-link="project-link"
+                    >Project</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="link-menu" data-link="contact-link"
+                    >Contact</a
+                  >
+                </li>
+              </ul>
+            </nav>
+          </section>
+          <section class="header-top-right">
+            <button class="mood">
+              <span
+                ><svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="#ededed"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="lucide lucide-sun-icon lucide-sun"
+                >
+                  <circle cx="12" cy="12" r="4" />
+                  <path d="M12 2v2" />
+                  <path d="M12 20v2" />
+                  <path d="m4.93 4.93 1.41 1.41" />
+                  <path d="m17.66 17.66 1.41 1.41" />
+                  <path d="M2 12h2" />
+                  <path d="M20 12h2" />
+                  <path d="m6.34 17.66-1.41 1.41" />
+                  <path d="m19.07 4.93-1.41 1.41" /></svg
+              ></span>
+            </button>
+          </section>
+        </section>
+      </header>
+
+
+      <!-- main---------------------->
+       <main class="contact-me">
+        <section class="titile-my-project lazy-item">
+          <h2>Contact Me</h2>
+          <p>
+            Feel free to reach out! I'm open to new opportunities, collaborations, or just a friendly hello.
+          </p>
+        </section>
+
+        <!-- form -->
+         <div class="container-connect">
+         <form action="#" class="form-tel">
+            <h2>Lets Talk</h2>
+            <input type="text" placeholder="Your Name">
+            <input type="email" placeholder="Your Email">
+            <textarea name="message" placeholder="Your Message"></textarea>
+            <button type="submit" class="btn-Submit">Send Message</button>
+         </form>
+
+         <section class="contact-info">
+            <h2>Contact Info</h2>
+            <div class="container-items">
+                <div class="item-connect">
+                    <span class="icon-text"><span><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#a855f7"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-mail preview-icon"
+                  >
+                    <path d="m22 7-8.991 5.727a2 2 0 0 1-2.009 0L2 7" />
+                    <rect x="2" y="4" width="20" height="16" rx="2" /></svg
+                ></span> <span>Email</span></span>
+                <span>saeed1200001@gmail.com</span>
+                </div>
+                <div class="item-connect">
+                    <span class="icon-text"><span><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-phone preview-icon"><path d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233 14 14 0 0 0 6.392 6.384"/></svg></span> <span>Phone</span></span>
+                <span>+98 992 753 5144</span>
+                </div>
+                <div class="item-connect">
+                    <span class="icon-text"><span><svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="#a855f7"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    class="lucide lucide-map-pin preview-icon"
+                  >
+                    <path
+                      d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"
+                    />
+                    <circle cx="12" cy="10" r="3" /></svg
+                ></span> <span>Location</span></span>
+                <span>Iran, Tehran</span>
+                </div>
+                <div class="item-connect">
+                    <span class="icon-text"><span><svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#a855f7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-headset-icon lucide-headset"><path d="M3 11h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-5Zm0 0a9 9 0 1 1 18 0m0 0v5a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3Z"/><path d="M21 16v2a4 4 0 0 1-4 4h-5"/></svg></span> <span>Connect</span></span>
+                <span></span>
+                </div>
+            </div>
+         </section>
+         </div>
+       </main>
 
         <!-- nav -->
          <div class="contaner-nav">

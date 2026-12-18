@@ -984,6 +984,14 @@ footer span {
   text-align: center;
   color: var(--text-secondary2);
 }
+.my-project .projects .container-card{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 2rem;
+  }
 
 /* هاله نور */
 .card-project::before,
@@ -1018,6 +1026,77 @@ footer span {
   }
 }
 
+
+
+/* main contact */
+.contact-me{
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding-bottom: 5rem;
+}
+.contact-me .form-tel{
+  display: flex;
+  margin-top: 3rem;
+  flex-direction: column;
+  gap: 2rem;
+  background: var(--bg-card2);
+  padding: 3rem 1.5rem;
+  border-radius: .6rem;
+  border: 1px solid var(--border);
+}
+.contact-me .form-tel input{
+  background: var(--background-skill);
+  border: 2px solid var(--border);
+  padding: 1rem;
+  border-radius: .4rem;
+  color: var(--text-primary);
+}
+.contact-me .form-tel textarea{
+  background: var(--background-skill);
+  border: 2px solid var(--border);
+  padding: 1rem;
+  border-radius: .4rem;
+  color: var(--text-primary);
+  height: 8rem;
+}
+
+.contact-me .form-tel .btn-Submit{
+  background: var(--border-skill);
+  border-radius: .6rem;
+  border: none;
+  color: var(--text-primary);
+  padding: .7rem;
+}
+
+.contact-me .contact-info{
+  background: var(--bg-card2);
+  border: 1px solid var(--border);
+  display: flex;
+  margin-top: 3rem;
+  flex-direction: column;
+  gap: 2rem;
+  background: var(--bg-card2);
+  padding: 3rem 1.5rem;
+  border-radius: .6rem;
+}
+.contact-me .contact-info .container-items{
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.contact-me .contact-info .item-connect{
+  display: flex;
+  flex-direction: column;
+  gap: .2rem;
+}
+.contact-me .item-connect .icon-text{
+  display: flex;
+  align-items: center;
+  gap: .5rem;
+}
+
 /* resposiv */
 @media screen and (max-width: 576px){
   html{
@@ -1032,6 +1111,18 @@ footer span {
   .header-top-nav {
     display: block;
   }
+  .my-project .projects{
+    align-items: center;justify-content: center;
+  }
+  .card-project{
+    width: 70%;
+  }
+  .form-tel, .contact-info{
+    width: 80%;
+    margin: 0 auto;
+  }
+  
+
 }
 @media screen and (min-width: 768px) {
   .contaner {
@@ -1040,6 +1131,20 @@ footer span {
   .header-bottom {
     display: flex;
     justify-content: space-between;
+  }
+  .my-project .projects .container-card{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 2rem;
+  }
+  .card-project{
+    width: 70%;
+  }
+  .container-connect{
+    display: flex;
+    gap: 1rem;
   }
 }
 @media screen and (min-width: 916px) {
